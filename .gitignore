@@ -1,0 +1,18 @@
+# dev log
+build_process.md
+
+# Environment variables
+.env
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE settings
+.vscode/
+
+# Generated databases
+chroma_db/
